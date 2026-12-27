@@ -19,7 +19,14 @@ document.addEventListener("DOMContentLoaded", function () {
       cat: "Ladies Bags",
       price: "350"
     }
-  ];
+  ];,
+    {
+      img: "IMG-20261227-WA0036.jpg",
+      name: "Hand bag classic look for every occasion",
+      cat: "Ladies Bags",
+      price: "350"
+    }
+                          
 
   if (productsGrid) {
     extraBags.forEach(bag => {
